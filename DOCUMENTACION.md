@@ -55,6 +55,8 @@ El lenguaje de programación es Python 3.
 
 Para su correcta operación, cada programa(agente y API) requieren de software y librerias que deben ser instaladas previamente. Cada componente cuenta con los requerimientos necesarios en los archivos `requirements.txt`
 
+La base de datos utilizada es SQLite3 y se usa SQLAlchemy y pandas para la interacción con la misma desde la aplicación.
+
 **EJECUCIÓN**
 
 En la terminal de linux, ejecutar el comando: 
