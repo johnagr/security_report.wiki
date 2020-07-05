@@ -31,11 +31,11 @@ Este programa contiene dos clases: Data e Inventory
 `class Data()` 
 Se encarga de la gestión y almacenamiento de los datos recopilados por el agente, de manera persistente en la base de datos embebida(SQLite), como para exportar los resultados en archivos JSON y CSV.
 
-> Esta clase cuenta con dos métodos:
+Esta clase cuenta con dos métodos:
 
 > `db(post_data) `realiza las actividades de crear e inicializar la base de datos, así como de almacenar los datos recibidos. La funcionalidad creada permite que la base de datos se cree automáticamente y no sea necesario hacer algún proceso externo por fuera de la aplicación.
 
-`export_to_file(post_data) ` consolida la información del inventario y genera los reportes en JSON y CSV
+> `export_to_file(post_data) ` consolida la información del inventario y genera los reportes en JSON y CSV
 
 
 `class Inventory()`
@@ -43,4 +43,18 @@ Procesa todas las peticiones del agente y gestiona el recurso expuesto(endpoint)
 
 > Soporta los métodos HTTP: `get(self)` y `post(self) `. Otros métodos como PUT y DELETE no fueron incluidos como parte de esta versión inicial, al no ser requeridos como parte de la funcionalidad
 
+## **3. CONFIGURACIÓN Y EJECUCIÓN**
 
+**GENERALIDADES**
+
+La base de instalación del sistema operativo, tanto para el agente como para el api, es `Debian Buster`; sin embargo, también fue probado en `Ubuntu 20.04`. 
+
+El lenguaje de programación es Python 3.
+
+Para su correcta operación, cada programa(agente y api) requiere de software y librerias que deben ser instaladas previamente. Cada programa cuenta con los requerimientos necesarios en los archivos `requirements.txt`
+
+**CONTENEDORES**
+
+La aplicación soporta el uso de contenedores mediante la plataforma DOCKER. En el repositorio se encuentran los archivos necesarios (Dockerfile) para generar un contenedor de cada programa. Teniendo en cuenta las prácticas recomendadas, cada programa tiene su propia configuración, esto con el fin que se creen contenedores independientes por función.
+
+Las instrucciones para crear y ejecutar los contenedores se encuentra en la documentación oficial [Docker](https://docs.docker.com/get-started/part2/)
