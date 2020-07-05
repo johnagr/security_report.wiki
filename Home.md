@@ -21,3 +21,19 @@ El agente está compuesto de: una clase "Inventory" y 6 métodos:
 `ip_info()` recopila la IP de la máquina con el comando **hostname**
 
 `send_data()` envia los datos recopilados al endpoint mediante el método post de la librería HTTP "requests"
+
+**API**
+
+El API fue construido con el framework web Flask y la extensión flask-restful, la cual permite el uso de clases para el manejo de las peticiones.
+
+Este programa contiene dos clases: Data e Inventory
+
+`class Data()` se encarga de la gestión y almacenamiento de los datos recopilados por el agente, de manera persistente en la base de datos embebida(SQLLite), como para exportar los resultados en archivos JSON y CSV.
+
+Esta clase cuenta con dos métodos:
+
+db(post_data) realiza las actividades de crear e inicializar la base de datos, así como de almacenar los datos recibidos. La funcionalidad creada permite que la base de datos se cree automáticamente y no sea necesario hacer algún proceso externo por fuera de la aplicación.
+
+
+
+
