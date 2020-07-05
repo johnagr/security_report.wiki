@@ -58,8 +58,8 @@ Para su correcta operación, cada programa(agente y API) requieren de software y
 **EJECUCIÓN**
 
 En la terminal de linux, ejecutar el comando: 
-* para el API:`api.py` 
-* para el agente: `agent.py `
+1. para el API:`api.py` 
+1. para el agente: `agent.py `
 
 Tanto el agente como el API no requieren parametros adicionales para su ejecución. De igual forma, fueron creados para que no requieran privilegios especiales a través de SUDO.
 
