@@ -33,9 +33,9 @@ Se encarga de la gestión y almacenamiento de los datos recopilados por el agent
 
 Esta clase cuenta con dos métodos:
 
-> `db(post_data) `realiza las actividades de crear e inicializar la base de datos, así como de almacenar los datos recibidos. La funcionalidad creada permite que la base de datos se cree automáticamente y no sea necesario hacer algún proceso externo por fuera de la aplicación.
+> `db(post_data) `realiza las actividades de crear e inicializar la base de datos, así como de almacenar los datos recibidos. La funcionalidad creada permite que la base de datos se cree automáticamente y no sea necesario hacer algún proceso externo por fuera de la aplicación. El archivo .db queda almacenado por defecto en la raiz de la carpeta donde se ejecutó el API.
 
-> `export_to_file(post_data) ` consolida la información del inventario y genera los reportes en JSON y CSV
+> `export_to_file(post_data) ` consolida la información del inventario y genera los reportes en JSON y CSV. Los archivos quedan almacenados por defecto en la raiz de la carpeta donde se ejecutó el API.
 
 
 `class Inventory()`
