@@ -28,12 +28,16 @@ El API fue construido con el framework web Flask y la extensión flask-restful, 
 
 Este programa contiene dos clases: Data e Inventory
 
-`class Data()` se encarga de la gestión y almacenamiento de los datos recopilados por el agente, de manera persistente en la base de datos embebida(SQLLite), como para exportar los resultados en archivos JSON y CSV.
+`class Data()` 
+Se encarga de la gestión y almacenamiento de los datos recopilados por el agente, de manera persistente en la base de datos embebida(SQLLite), como para exportar los resultados en archivos JSON y CSV.
 
-Esta clase cuenta con dos métodos:
+> Esta clase cuenta con dos métodos:
 
-db(post_data) realiza las actividades de crear e inicializar la base de datos, así como de almacenar los datos recibidos. La funcionalidad creada permite que la base de datos se cree automáticamente y no sea necesario hacer algún proceso externo por fuera de la aplicación.
+> `db(post_data) `realiza las actividades de crear e inicializar la base de datos, así como de almacenar los datos recibidos. La funcionalidad creada permite que la base de datos se cree automáticamente y no sea necesario hacer algún proceso externo por fuera de la aplicación.
 
+`class Inventory()`
+Procesa todas las peticiones del agente y gestiona el recurso expuesto(endpoint) para recibir de manera correcta los datos recolectados.
 
+> Soporta los métodos HTTP: `get(self)` y `post(self) `. Otros métodos como PUT y DELETE no fueron incluidos como parte de esta versión inicial, al no ser requeridos como parte de la funcionalidad
 
 
