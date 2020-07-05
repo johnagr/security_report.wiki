@@ -24,9 +24,9 @@ El agente está compuesto de: una clase "Inventory" y 6 métodos:
 
 **API**
 
-El API fue construido con el framework web Flask y la extensión flask-restful, la cual permite el uso de clases para el manejo de las peticiones.
+El API fue construido con el framework web Flask y la extensión flask-restful, la cual permite el uso de clases para el manejo de las peticiones. Este componente, tiene configurado un endpoint o recurso(inventory) para la gestión de las peticiones.
 
-Este programa contiene dos clases: Data e Inventory
+Contiene dos clases: Data e Inventory
 
 `class Data()` 
 Se encarga de la gestión y almacenamiento de los datos recopilados por el agente, de manera persistente en la base de datos embebida(SQLite), como para exportar los resultados en archivos JSON y CSV.
@@ -43,15 +43,26 @@ Procesa todas las peticiones del agente y gestiona el recurso expuesto(endpoint)
 
 > Soporta los métodos HTTP: `get(self)` y `post(self) `. Otros métodos como PUT y DELETE no fueron incluidos como parte de esta versión inicial, al no ser requeridos como parte de la funcionalidad
 
+El acceso al endpoint se realiza a través de <URL>:5000/inventory
+
 ## **3. CONFIGURACIÓN Y EJECUCIÓN**
 
 **GENERALIDADES**
 
-La base de instalación del sistema operativo, tanto para el agente como para el api, es `Debian Buster`; sin embargo, también fue probado en `Ubuntu 20.04`. 
+La base de instalación del sistema operativo, tanto para el agente como para el API, es `Debian Buster`; sin embargo, también fue probado en `Ubuntu 20.04`. 
 
 El lenguaje de programación es Python 3.
 
-Para su correcta operación, cada programa(agente y api) requiere de software y librerias que deben ser instaladas previamente. Cada programa cuenta con los requerimientos necesarios en los archivos `requirements.txt`
+Para su correcta operación, cada programa(agente y API) requieren de software y librerias que deben ser instaladas previamente. Cada componente cuenta con los requerimientos necesarios en los archivos `requirements.txt`
+
+**EJECUCIÓN**
+
+En la terminal de linux, ejecutar el comando: 
+* para el API:`api.py` 
+* para el agente: `agent.py `
+
+Tanto el agente como el API no requieren parametros adicionales para su ejecución. De igual forma, fueron creados para que no requieran privilegios especiales a través de SUDO.
+
 
 **CONTENEDORES**
 
