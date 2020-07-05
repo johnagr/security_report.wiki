@@ -68,4 +68,4 @@ Tanto el agente como el API no requieren parametros adicionales para su ejecuci�
 
 La aplicación soporta el uso de contenedores mediante la plataforma DOCKER. En el repositorio se encuentran los archivos necesarios (Dockerfile) para generar un contenedor de cada programa. Teniendo en cuenta las prácticas recomendadas, cada programa tiene su propia configuración, esto con el fin que se creen contenedores independientes por función.
 
-Las instrucciones para crear y ejecutar los contenedores se encuentra en la documentación oficial [Docker](https://docs.docker.com/get-started/part2/)
+Las instrucciones para crear y ejecutar los contenedores se encuentra en la documentación oficial: [Build and run your image](https://docs.docker.com/get-started/part2/)
