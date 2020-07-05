@@ -43,7 +43,7 @@ Procesa todas las peticiones del agente y gestiona el recurso expuesto(endpoint)
 
 > Soporta los métodos HTTP: `get(self)` y `post(self) `. Otros métodos como PUT y DELETE no fueron incluidos como parte de esta versión inicial, al no ser requeridos como parte de la funcionalidad
 
-El acceso al endpoint se realiza a través de <URL>:5000/inventory
+El acceso al endpoint se realiza a través de `<URL>:5000/inventory`
 
 ## **3. CONFIGURACIÓN Y EJECUCIÓN**
 
